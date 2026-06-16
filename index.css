@@ -1,0 +1,71 @@
+.black-ops-one-regular {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.chelsea-market-regular {
+  font-family: "Chelsea Market", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0px;
+  background-color: #333333;
+  display: flex;
+  justify-content: center;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 50px 160px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+.heading{
+    font-family: Chelsea Market;
+    font-size: 30px;
+    text-align: center;
+}
+.fifa{
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 0px;
+    color: white;    
+    background-color: rgb(42, 159, 255);
+    background-position: center;
+}
+
+.mid{
+    display: flex;
+    flex-direction: row;
+}
+.mid img{
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-right: 30px;
+    box-shadow: 10px 10px 10px black;
+    object-fit: cover;
+    width: 350px;
+}
+.mid img:hover {
+    box-shadow: none;
+    width: 340px;  
+}
+.full{
+    margin-top: 20px;
+    text-decoration: underline;
+    font-size: larger;
+    font-family: Black Ops One;
+}

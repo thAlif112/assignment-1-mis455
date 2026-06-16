@@ -1,0 +1,44 @@
+.logo {
+    border-color: rgb(211, 49, 49);
+    border-width: 2px;
+    border-radius: 10px;
+    border-style: solid;
+    width: 250px;
+    object-position: center;
+}
+.banner{
+    width: 1500px;
+    height: 500px;
+    object-fit: cover;
+    margin: 0px 0px 0px 0px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  gap: 20px;
+}
+.name{
+    font-size: 80px;
+    color: rgb(213, 64, 45);
+}
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-color: rgba(220, 49, 26, 0.93);
+  padding: 10px;
+  box-shadow: 10px 10px 10px black;
+  margin: 25px 25px 50px 25px;
+}
+.container div {
+  background-color: rgb(218, 217, 119);
+  border: 1px solid black;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+}
+.return{
+    font-size: larger;
+    margin-bottom: 150px;
+}
